@@ -1,0 +1,88 @@
+Privacy Policy
+Privacy Policy for TeamTrail
+
+TeamTrail ("we", "our", or "us") provides employee attendance, check-in, check-out, and work-location verification services for organizations. This Privacy Policy explains what information we collect, how we use it, how we share it, and the choices available to users.
+
+By using TeamTrail, you agree to the collection and use of information in accordance with this Privacy Policy.
+
+Information We Collect
+We may collect the following types of information:
+
+Account information: name, email address, employee ID, organization ID, and other profile details provided by your employer or by you.
+
+Attendance data: check-in and check-out times, attendance status, shift details, and related records.
+
+Location data: precise GPS location, approximate location, background location, and geofence-related data when required for attendance verification and tracking.
+
+Photo and camera data: selfie images captured during attendance verification.
+
+Device and app data: device model, operating system version, app version, battery percentage, IP address, error logs, and diagnostic information.
+
+Usage data: app interactions, feature usage, and operational logs.
+
+How We Use Information
+We use the collected information to:
+
+verify employee identity during attendance actions,
+
+confirm whether a user is inside an approved work geofence,
+
+record check-in and check-out events,
+
+provide attendance reports and administrative dashboards,
+
+prevent fraud, fake GPS use, and unauthorized attendance entries,
+
+maintain app security, reliability, and troubleshooting,
+
+comply with legal and organizational requirements.
+
+Location and Camera Access
+TeamTrail may request access to your device’s camera and location services. Camera access is used to capture a selfie for identity verification during attendance. Location access is used to confirm attendance at an approved work location and may include foreground or background location tracking depending on your organization’s settings and the app’s features.
+
+Sharing of Information
+We do not sell personal data. We may share information only in the following situations:
+
+with your organization’s authorized administrators,
+
+with service providers that help us operate the app, such as hosting, analytics, authentication, database, or notification services,
+
+when required by law, regulation, or legal process,
+
+to protect the rights, safety, or security of TeamTrail, our users, or others.
+
+Data Retention
+We keep personal data only as long as necessary to provide the service, comply with legal obligations, resolve disputes, and enforce agreements. Attendance and location records may be retained according to your organization’s policy and applicable law.
+
+Security
+We use reasonable administrative, technical, and physical safeguards to protect your information. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security.
+
+Children’s Privacy
+TeamTrail is not intended for children. We do not knowingly collect personal information from children under the age required by law for consent in your jurisdiction.
+
+Your Rights and Choices
+Depending on your location and applicable law, you may have rights to:
+
+access your personal data,
+
+request correction or deletion,
+
+withdraw consent where applicable,
+
+object to or restrict certain processing.
+
+To make a request, contact us using the details below.
+
+Third-Party Services
+TeamTrail may use third-party services such as Firebase or similar infrastructure providers to support authentication, database storage, analytics, notifications, or app functionality. These providers may process information under their own privacy policies.
+
+Changes to This Policy
+We may update this Privacy Policy from time to time. When we do, we will revise the effective date and post the updated version on this page.
+
+Contact Us
+If you have questions about this Privacy Policy or your data, contact us at:
+
+Email: care.crynetsystem14@gmail.com
+Website: https://github.com/hemantcrynet/SIFM-TeamTrail-Privacy-policy
+
+Effective date: July 4, 2026
